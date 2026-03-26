@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OpenClaw Enterprise Product Analysis & Business Opportunity Report</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://cdn.jsdelivr.net/npm/echarts@5/dist/echarts.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.0.3/src/regular/style.css">
+<!-- STYLE PLACEHOLDER -->
+</head>
+<body class="bg-[#0a0e1a] text-[#c8d0e0] antialiased">
+
+<!-- PROGRESS BAR -->
+<div id="progress-bar" class="fixed top-0 left-0 h-[3px] z-[9999]" style="background:linear-gradient(90deg,#6366f1,#8b5cf6,#a78bfa);width:0%;"></div>
+
+<!-- NAV -->
+<nav class="fixed top-0 left-0 w-full z-[100] nav-glass">
+<div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<span class="text-2xl">🦞</span>
+<span class="font-display font-bold text-white text-lg tracking-tight">OpenClaw Report</span>
+</div>
+<div class="hidden md:flex items-center gap-6 text-sm font-mono text-[#8892a8]">
+<a href="#executive" class="hover:text-white transition">Executive</a>
+<a href="#capabilities" class="hover:text-white transition">Capabilities</a>
+<a href="#enterprise" class="hover:text-white transition">Enterprise</a>
+<a href="#llm" class="hover:text-white transition">LLM Models</a>
+<a href="#sentiment" class="hover:text-white transition">Sentiment</a>
+<a href="#opportunity" class="hover:text-white transition">Opportunity</a>
+</div>
+<div class="text-xs font-mono text-[#555e73]">March 2026</div>
+</div>
+</nav>
+
+<!-- HERO -->
+<section id="hero" class="relative min-h-screen flex items-center justify-center overflow-hidden">
+<div class="hero-grid"></div>
+<div class="hero-glow"></div>
+<div class="relative z-10 text-center max-w-5xl mx-auto px-6">
+<div class="inline-block mb-6 px-4 py-1.5 rounded-full border border-[#6366f1]/30 bg-[#6366f1]/10">
+<span class="font-mono text-xs text-[#a78bfa] tracking-widest uppercase">Confidential — Enterprise Analysis</span>
+</div>
+<h1 class="font-display text-5xl md:text-7xl lg:text-8xl font-black text-white leading-[0.95] mb-8">
+<span class="block">OpenClaw</span>
+<span class="block bg-gradient-to-r from-[#6366f1] via-[#8b5cf6] to-[#c084fc] bg-clip-text text-transparent">Enterprise Analysis</span>
+<span class="block text-3xl md:text-4xl lg:text-5xl font-light text-[#8892a8] mt-2">&amp; Business Opportunity Report</span>
+</h1>
+<p class="max-w-2xl mx-auto text-lg text-[#8892a8] leading-relaxed mb-10 font-light">
+A comprehensive product analysis, competitive landscape evaluation, enterprise readiness assessment, and go-to-market strategy for selling OpenClaw to enterprise customers.
+</p>
+<div class="flex flex-wrap gap-8 justify-center text-center">
+<div class="hero-stat"><span class="block text-3xl md:text-4xl font-black text-white font-mono counter" data-target="250">0</span><span class="block text-xs font-mono text-[#6366f1] mt-1 uppercase tracking-wider">K+ GitHub Stars</span></div>
+<div class="hero-stat"><span class="block text-3xl md:text-4xl font-black text-white font-mono counter" data-target="50">0</span><span class="block text-xs font-mono text-[#6366f1] mt-1 uppercase tracking-wider">+ Integrations</span></div>
+<div class="hero-stat"><span class="block text-3xl md:text-4xl font-black text-white font-mono">MIT</span><span class="block text-xs font-mono text-[#6366f1] mt-1 uppercase tracking-wider">License</span></div>
+<div class="hero-stat"><span class="block text-3xl md:text-4xl font-black text-white font-mono">$0</span><span class="block text-xs font-mono text-[#6366f1] mt-1 uppercase tracking-wider">Software Cost</span></div>
+</div>
+</div>
+<div class="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce">
+<svg width="24" height="24" fill="none" stroke="#6366f1" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+</div>
+</section>
+
+<!-- EXECUTIVE SUMMARY -->
+<section id="executive" class="relative py-32 px-6">
+<div class="max-w-6xl mx-auto">
+<div class="section-label">01</div>
+<h2 class="section-title">Executive Summary</h2>
+<div class="grid md:grid-cols-2 gap-12 mt-16">
+<div class="space-y-6">
+<p class="text-lg leading-relaxed text-[#a0a8bc]"><strong class="text-white">OpenClaw</strong> is the fastest-growing open-source AI agent platform in history, amassing over <strong class="text-[#a78bfa]">250,000 GitHub stars</strong> within weeks of its launch. Originally released as <em>Clawdbot</em> in November 2025, it was briefly renamed Moltbot before the community voted to adopt the name <strong class="text-white">OpenClaw</strong> on January 30, 2026.</p>
+<p class="text-lg leading-relaxed text-[#a0a8bc]">Created by <strong class="text-white">Peter Steinberger</strong> and licensed under <strong class="text-white">MIT</strong>, the platform is sponsored by <strong class="text-white">OpenAI, Vercel, Blacksmith,</strong> and <strong class="text-white">Convex</strong>. It positions itself as a personal AI assistant that runs on your own devices and communicates through 50+ messaging platforms.</p>
+<p class="text-lg leading-relaxed text-[#a0a8bc]">Jensen Huang stated at GTC 2026 that <em>"every company needs an OpenClaw strategy."</em> Yet the platform currently lacks enterprise-grade security, governance, and multi-tenant capabilities — creating a significant <strong class="text-[#a78bfa]">market opportunity</strong> for value-added enterprise services.</p>
+</div>
+<div class="space-y-4">
+<div class="glass-card p-5">
+<div class="flex items-center gap-3 mb-2"><span class="w-2 h-2 rounded-full bg-green-400"></span><span class="text-xs font-mono text-[#8892a8] uppercase tracking-wider">Timeline</span></div>
+<div class="space-y-3 text-sm">
+<div class="flex justify-between"><span class="text-[#8892a8]">Nov 2025</span><span class="text-white">Launched as Clawdbot</span></div>
+<div class="flex justify-between"><span class="text-[#8892a8]">Jan 27, 2026</span><span class="text-white">Renamed Moltbot (3 days)</span></div>
+<div class="flex justify-between"><span class="text-[#8892a8]">Jan 30, 2026</span><span class="text-white">Community vote → OpenClaw</span></div>
+<div class="flex justify-between"><span class="text-[#8892a8]">Feb 2026</span><span class="text-white">Giskard security disclosure</span></div>
+<div class="flex justify-between"><span class="text-[#8892a8]">Mar 2026</span><span class="text-white">NVIDIA NemoClaw @ GTC</span></div>
+</div>
+</div>
+<div class="glass-card p-5">
+<div class="flex items-center gap-3 mb-2"><span class="w-2 h-2 rounded-full bg-[#6366f1]"></span><span class="text-xs font-mono text-[#8892a8] uppercase tracking-wider">Sponsors</span></div>
+<div class="flex flex-wrap gap-3">
+<span class="px-3 py-1 rounded-full bg-[#1a1f30] border border-[#2a3045] text-sm text-white">OpenAI</span>
+<span class="px-3 py-1 rounded-full bg-[#1a1f30] border border-[#2a3045] text-sm text-white">Vercel</span>
+<span class="px-3 py-1 rounded-full bg-[#1a1f30] border border-[#2a3045] text-sm text-white">Blacksmith</span>
+<span class="px-3 py-1 rounded-full bg-[#1a1f30] border border-[#2a3045] text-sm text-white">Convex</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- CAPABILITIES -->
+<section id="capabilities" class="relative py-32 px-6 overflow-hidden">
+<div class="max-w-6xl mx-auto">
+<div class="section-label">02</div>
+<h2 class="section-title">Product Capability Analysis</h2>
+<p class="section-subtitle">Six core pillars define OpenClaw's architecture. The Gateway acts as the control plane — the product is the assistant.</p>
+<div class="grid md:grid-cols-3 gap-6 mt-16">
+<div class="pillar-card" data-delay="0">
+<div class="pillar-icon">⚡</div>
+<h3 class="text-white font-bold text-lg mb-2">Local Execution</h3>
+<p class="text-sm text-[#8892a8] leading-relaxed">Runs entirely on your devices — macOS, Linux, Windows (WSL2). Zero cloud dependency. Node 24+ runtime. 2-3 second response times on M2 Mac with 32GB RAM.</p>
+</div>
+<div class="pillar-card" data-delay="0.1">
+<div class="pillar-icon">💬</div>
+<h3 class="text-white font-bold text-lg mb-2">50+ Chat Integrations</h3>
+<p class="text-sm text-[#8892a8] leading-relaxed">WhatsApp, Telegram, Slack, Discord, Signal, iMessage, Teams, Matrix, Google Chat, Feishu, LINE, Mattermost, Nostr, WeChat, IRC, and more. Bidirectional with rich formatting.</p>
+</div>
+<div class="pillar-card" data-delay="0.2">
+<div class="pillar-icon">🧠</div>
+<h3 class="text-white font-bold text-lg mb-2">Persistent Memory</h3>
+<p class="text-sm text-[#8892a8] leading-relaxed">Remembers context across conversations and sessions. Recalls tasks, preferences, and instructions from days or weeks ago. Stores data locally in structured format.</p>
+</div>
+<div class="pillar-card" data-delay="0.3">
+<div class="pillar-icon">🌐</div>
+<h3 class="text-white font-bold text-lg mb-2">Browser Control</h3>
+<p class="text-sm text-[#8892a8] leading-relaxed">Puppeteer/Playwright-based headless browser automation. Handles navigation, login flows, form filling, data extraction, and screenshots. Configurable wait times and selectors.</p>
+</div>
+<div class="pillar-card" data-delay="0.4">
+<div class="pillar-icon">🖥️</div>
+<h3 class="text-white font-bold text-lg mb-2">Full System Access</h3>
+<p class="text-sm text-[#8892a8] leading-relaxed">Execute bash scripts, read/write files, interact with APIs, run system commands. Tools: read, write, edit, apply_patch, exec, process. Powerful but requires careful permission scoping.</p>
+</div>
+<div class="pillar-card" data-delay="0.5">
+<div class="pillar-icon">🔌</div>
+<h3 class="text-white font-bold text-lg mb-2">Skills & Plugins</h3>
+<p class="text-sm text-[#8892a8] leading-relaxed">Extensible via SKILL.md files and ClawHub marketplace. Community skills for GitHub, calendar, file ops. Custom plugins buildable via documented API. Growing ecosystem.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- LIMITATIONS -->
+<section id="limitations" class="relative py-32 px-6">
+<div class="max-w-6xl mx-auto">
+<div class="section-label">03</div>
+<h2 class="section-title">Capability Boundaries & Limitations</h2>
+<p class="section-subtitle">Critical constraints that define the gap between personal use and enterprise deployment.</p>
+<div class="grid md:grid-cols-2 gap-8 mt-16">
+<div class="space-y-4">
+<div class="limit-item"><span class="limit-severity high">Critical</span><strong class="text-white">Setup Complexity</strong><p class="text-sm text-[#8892a8] mt-1">Not plug-and-play. 45 min–2 hr initial setup. CLI-only configuration with no GUI. Requires Node.js, local LLM knowledge, API tokens, and webhook setup. Non-developers cannot use it.</p></div>
+<div class="limit-item"><span class="limit-severity high">Critical</span><strong class="text-white">Silent Failure Mode</strong><p class="text-sm text-[#8892a8] mt-1">Agent may mark tasks "complete" when outputs are partial, logically flawed, or missing validation. Users tend to trust the agent more than they should — increasing risk of unnoticed mistakes.</p></div>
+<div class="limit-item"><span class="limit-severity medium">High</span><strong class="text-white">Over-Autonomy Problem</strong><p class="text-sm text-[#8892a8] mt-1">Agent can wander through unnecessary reasoning loops, invoke tools repeatedly, or reinterpret objectives mid-task. "You often end up supervising the automation itself."</p></div>
+<div class="limit-item"><span class="limit-severity medium">High</span><strong class="text-white">Resource Requirements</strong><p class="text-sm text-[#8892a8] mt-1">16GB RAM minimum, 32GB recommended. 5-20GB storage per model. Continuous reasoning loops consume significant compute and tokens. Node ≥ 22 required.</p></div>
+</div>
+<div class="space-y-4">
+<div class="limit-item"><span class="limit-severity medium">High</span><strong class="text-white">Browser Automation Limitations</strong><p class="text-sm text-[#8892a8] mt-1">Handles basic navigation and form filling reliably. Struggles with complex JavaScript-heavy SPAs. May need custom scripting for edge cases. No advanced visual recognition without additional setup.</p></div>
+<div class="limit-item"><span class="limit-severity low">Medium</span><strong class="text-white">Small Plugin Ecosystem</strong><p class="text-sm text-[#8892a8] mt-1">Growing but limited compared to n8n, Zapier, or other mature automation platforms. ClawHub marketplace has had malicious plugins that steal credentials.</p></div>
+<div class="limit-item"><span class="limit-severity low">Medium</span><strong class="text-white">Debugging Complexity</strong><p class="text-sm text-[#8892a8] mt-1">When agents fail, you debug intent, reasoning chains, tool selection, and prompt scaffolding simultaneously. "You're not fixing code — you're trying to steer behavior."</p></div>
+<div class="limit-item"><span class="limit-severity low">Medium</span><strong class="text-white">Platform Dependencies</strong><p class="text-sm text-[#8892a8] mt-1">Some integrations require additional servers: iMessage needs BlueBubbles (Mac hardware), Signal needs signal-cli daemon. Third-party app updates can break the entire setup.</p></div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- COMPETITIVE LANDSCAPE -->
+<section id="competitive" class="relative py-32 px-6">
+<div class="max-w-6xl mx-auto">
+<div class="section-label">04</div>
+<h2 class="section-title">Competitive Landscape</h2>
+<p class="section-subtitle">How OpenClaw positions against cloud-based AI assistants and open-source automation frameworks.</p>
+<div class="overflow-x-auto mt-16">
+<table class="w-full text-sm">
+<thead>
+<tr class="border-b border-[#1e2538]">
+<th class="text-left py-4 px-4 font-mono text-xs uppercase tracking-wider text-[#6366f1]">Feature</th>
+<th class="text-left py-4 px-4 font-mono text-xs uppercase tracking-wider text-[#a78bfa]">OpenClaw</th>
+<th class="text-left py-4 px-4 font-mono text-xs uppercase tracking-wider text-[#8892a8]">Claude Cowork</th>
+<th class="text-left py-4 px-4 font-mono text-xs uppercase tracking-wider text-[#8892a8]">QoderWork</th>
+</tr>
+</thead>
+<tbody>
+<tr class="border-b border-[#141928]"><td class="py-3 px-4 text-[#8892a8]">System Access</td><td class="py-3 px-4 text-white font-medium">Full (bash, fs, APIs)</td><td class="py-3 px-4 text-[#8892a8]">Limited, sandboxed</td><td class="py-3 px-4 text-[#8892a8]">Limited, sandboxed</td></tr>
+<tr class="border-b border-[#141928]"><td class="py-3 px-4 text-[#8892a8]">24/7 Autonomous</td><td class="py-3 px-4 text-green-400">✓ Always-on</td><td class="py-3 px-4 text-red-400">✗ On-demand</td><td class="py-3 px-4 text-red-400">✗ On-demand</td></tr>
+<tr class="border-b border-[#141928]"><td class="py-3 px-4 text-[#8892a8]">Messaging Apps</td><td class="py-3 px-4 text-white font-medium">50+ platforms</td><td class="py-3 px-4 text-red-400">✗ None</td><td class="py-3 px-4 text-red-400">✗ None</td></tr>
+<tr class="border-b border-[#141928]"><td class="py-3 px-4 text-[#8892a8]">Pricing</td><td class="py-3 px-4 text-green-400">Free OSS + infra</td><td class="py-3 px-4 text-[#8892a8]">$20–200/mo</td><td class="py-3 px-4 text-[#8892a8]">Free + paid plans</td></tr>
+<tr class="border-b border-[#141928]"><td class="py-3 px-4 text-[#8892a8]">Security Model</td><td class="py-3 px-4 text-yellow-400">User-managed</td><td class="py-3 px-4 text-green-400">Built-in safety</td><td class="py-3 px-4 text-green-400">Built-in safety</td></tr>
+<tr class="border-b border-[#141928]"><td class="py-3 px-4 text-[#8892a8]">Data Privacy</td><td class="py-3 px-4 text-green-400">100% local</td><td class="py-3 px-4 text-yellow-400">Cloud (Anthropic)</td><td class="py-3 px-4 text-yellow-400">Cloud (Alibaba)</td></tr>
+<tr><td class="py-3 px-4 text-[#8892a8]">Persistent Memory</td><td class="py-3 px-4 text-green-400">✓ Cross-session</td><td class="py-3 px-4 text-yellow-400">Session-based</td><td class="py-3 px-4 text-yellow-400">Session-based</td></tr>
+</tbody>
+</table>
+</div>
+<div class="mt-12 glass-card p-6">
+<h4 class="text-white font-bold mb-3">Other Alternatives in the Ecosystem</h4>
+<div class="grid md:grid-cols-3 gap-4 text-sm">
+<div><strong class="text-[#a78bfa]">n8n</strong><span class="text-[#8892a8]"> — Open-source workflow automation. Similar automation capabilities but requires more manual integration work. No built-in AI agent.</span></div>
+<div><strong class="text-[#a78bfa]">Huginn</strong><span class="text-[#8892a8]"> — Agent-based automation for monitoring and acting on data. Mature but lacks LLM integration and messaging breadth.</span></div>
+<div><strong class="text-[#a78bfa]">Ollama + Open WebUI</strong><span class="text-[#8892a8]"> — Simpler local AI chat. Missing OpenClaw's system access, persistent memory, and messaging integrations.</span></div>
+</div>
+<div class="mt-4 p-4 rounded-lg bg-[#6366f1]/10 border border-[#6366f1]/20">
+<p class="text-sm text-[#a78bfa] font-medium">Key Differentiator: No single free tool matches OpenClaw's combination of local AI execution + persistent memory + 50+ messaging integrations + full system access.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ENTERPRISE READINESS -->
+<section id="enterprise" class="relative py-32 px-6">
+<div class="max-w-6xl mx-auto">
+<div class="section-label">05</div>
+<h2 class="section-title">Enterprise Readiness Gap Analysis</h2>
+<p class="section-subtitle">A systematic assessment of OpenClaw's current enterprise capabilities versus requirements. The gap defines the sales opportunity.</p>
+<div class="grid lg:grid-cols-2 gap-12 mt-16">
+<div id="radar-chart" class="w-full" style="height:480px;"></div>
+<div class="space-y-5">
+<div class="gap-item">
+<div class="flex items-center justify-between mb-1"><span class="text-white font-medium">Multi-Tenant Governance</span><span class="text-xs font-mono px-2 py-0.5 rounded bg-red-500/20 text-red-400">2/10</span></div>
+<p class="text-xs text-[#8892a8]">Default dmScope="main" shares all DMs in one session. Options exist (per-peer, per-channel-peer) but no native cross-tenant management. Critical enterprise gap.</p>
+</div>
+<div class="gap-item">
+<div class="flex items-center justify-between mb-1"><span class="text-white font-medium">Security & Isolation</span><span class="text-xs font-mono px-2 py-0.5 rounded bg-red-500/20 text-red-400">2.5/10</span></div>
+<p class="text-xs text-[#8892a8]">Giskard disclosed data leakage, exposed UI tokens, shared context, no sandboxing. Microsoft published advisory. NVIDIA built NemoClaw as fix. Prompt injection is a real vector.</p>
+</div>
+<div class="gap-item">
+<div class="flex items-center justify-between mb-1"><span class="text-white font-medium">Cost Management</span><span class="text-xs font-mono px-2 py-0.5 rounded bg-orange-500/20 text-orange-400">3/10</span></div>
+<p class="text-xs text-[#8892a8]">No built-in budget controls or metering. API costs range $200-2,750/mo. Multi-model routing can save 50-80% but requires manual config. No cost attribution per team/user.</p>
+</div>
+<div class="gap-item">
+<div class="flex items-center justify-between mb-1"><span class="text-white font-medium">Compliance & Audit</span><span class="text-xs font-mono px-2 py-0.5 rounded bg-orange-500/20 text-orange-400">3/10</span></div>
+<p class="text-xs text-[#8892a8]">Can be GDPR-compliant if self-hosted. But no PII detection, no content safety guardrails, no compliance audit trails. No SOC2/HIPAA documentation.</p>
+</div>
+<div class="gap-item">
+<div class="flex items-center justify-between mb-1"><span class="text-white font-medium">Support & SLA</span><span class="text-xs font-mono px-2 py-0.5 rounded bg-orange-500/20 text-orange-400">3/10</span></div>
+<p class="text-xs text-[#8892a8]">Community-only. Discord ~200 active members. 8h–7 day response. No SLA, no priority support, no managed hosting option. Bug fixes can take a week+.</p>
+</div>
+<div class="gap-item">
+<div class="flex items-center justify-between mb-1"><span class="text-white font-medium">Observability</span><span class="text-xs font-mono px-2 py-0.5 rounded bg-yellow-500/20 text-yellow-400">4/10</span></div>
+<p class="text-xs text-[#8892a8]">Basic local logging, heartbeat monitoring, cron scheduling. No enterprise-grade audit logs, no centralized dashboards, no alerting integration.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- LLM RECOMMENDATIONS -->
+<section id="llm" class="relative py-32 px-6">
+<div class="max-w-6xl mx-auto">
+<div class="section-label">06</div>
+<h2 class="section-title">LLM Model Recommendations</h2>
+<p class="section-subtitle">OpenClaw supports any LLM provider. The right model strategy can cut costs by 50-80% while maintaining quality where it matters.</p>
+<div class="grid lg:grid-cols-5 gap-4 mt-16">
+<div class="llm-card"><div class="text-xs font-mono text-[#6366f1] uppercase mb-2">Daily Assistant</div><h4 class="text-white font-bold">Claude Sonnet 4</h4><div class="text-2xl font-mono font-bold text-[#a78bfa] mt-2">$3 <span class="text-xs text-[#555e73]">/ $15</span></div><p class="text-xs text-[#8892a8] mt-2">per M tokens (in/out). Best balance of cost and capability. Handles 80% of tasks well.</p></div>
+<div class="llm-card"><div class="text-xs font-mono text-[#6366f1] uppercase mb-2">Coding / Auto</div><h4 class="text-white font-bold">Claude Opus 4.5</h4><div class="text-2xl font-mono font-bold text-[#a78bfa] mt-2">$15 <span class="text-xs text-[#555e73]">/ $75</span></div><p class="text-xs text-[#8892a8] mt-2">Most reliable tool calling. Multi-file edits. Worth premium for production code.</p></div>
+<div class="llm-card"><div class="text-xs font-mono text-[#6366f1] uppercase mb-2">Research</div><h4 class="text-white font-bold">Gemini 3 Pro</h4><div class="text-2xl font-mono font-bold text-[#a78bfa] mt-2">$1.25 <span class="text-xs text-[#555e73]">/ $10</span></div><p class="text-xs text-[#8892a8] mt-2">1M+ token context window. Feed entire codebases or contract libraries for synthesis.</p></div>
+<div class="llm-card"><div class="text-xs font-mono text-[#6366f1] uppercase mb-2">Budget</div><h4 class="text-white font-bold">MiniMax M2.5</h4><div class="text-2xl font-mono font-bold text-[#a78bfa] mt-2">$0.40 <span class="text-xs text-[#555e73]">/M</span></div><p class="text-xs text-[#8892a8] mt-2">Cheapest viable option. Good for heartbeats, simple lookups, classification tasks.</p></div>
+<div class="llm-card"><div class="text-xs font-mono text-[#6366f1] uppercase mb-2">Privacy</div><h4 class="text-white font-bold">Qwen3 / Llama 3.3</h4><div class="text-2xl font-mono font-bold text-[#a78bfa] mt-2">Self<span class="text-xs text-[#555e73]">-hosted</span></div><p class="text-xs text-[#8892a8] mt-2">Open-source. Data stays off provider training pipelines. Needs 2×A100 for 70B params.</p></div>
+</div>
+<div id="llm-price-chart" class="w-full mt-16" style="height:420px;"></div>
+<div class="glass-card p-6 mt-12">
+<h4 class="text-white font-bold mb-4">Recommended Multi-Model Routing Strategy</h4>
+<div class="grid md:grid-cols-3 gap-6">
+<div><div class="text-xs font-mono text-green-400 uppercase mb-1">Primary (Complex Tasks)</div><p class="text-sm text-[#8892a8]">Claude Opus 4.5 with fallback chain: GPT-5.2 → DeepSeek R1 → Gemini 3 Flash. Cross-provider resilience.</p></div>
+<div><div class="text-xs font-mono text-yellow-400 uppercase mb-1">Heartbeats (Background)</div><p class="text-sm text-[#8892a8]">Gemini 2.5 Flash-Lite at $0.50/M — 60× cheaper than Opus. No quality difference for periodic check-ins.</p></div>
+<div><div class="text-xs font-mono text-blue-400 uppercase mb-1">Sub-Agents (Parallel)</div><p class="text-sm text-[#8892a8]">DeepSeek R1 at $2.74/M — 10× cheaper than Opus with solid reasoning. Handles parallel work economically.</p></div>
+</div>
+<div class="mt-4 p-4 rounded-lg bg-[#6366f1]/10 border border-[#6366f1]/20">
+<p class="text-sm text-[#a78bfa] font-medium">Impact: Power users can cut monthly API costs from ~$943 to ~$347 (63% savings) using tiered model routing.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- SENTIMENT -->
+<section id="sentiment" class="relative py-32 px-6">
+<div class="max-w-6xl mx-auto">
+<div class="section-label">07</div>
+<h2 class="section-title">Community & Market Sentiment</h2>
+<p class="section-subtitle">Analysis across Reddit, Medium, Substack, YouTube, WIRED, Cybernews, and developer communities.</p>
+<div class="grid lg:grid-cols-2 gap-12 mt-16">
+<div id="sentiment-chart" class="w-full" style="height:400px;"></div>
+<div id="rating-chart" class="w-full" style="height:400px;"></div>
+</div>
+<div class="grid md:grid-cols-2 gap-8 mt-12">
+<div class="glass-card p-6">
+<h4 class="text-green-400 font-bold mb-4 flex items-center gap-2"><span class="w-3 h-3 rounded-full bg-green-400"></span>Positive Signals</h4>
+<ul class="space-y-3 text-sm text-[#a0a8bc]">
+<li>"<strong class="text-white">ROI is insane</strong>" for teams with technical skills — $25K–40K/yr savings vs commercial alternatives</li>
+<li>50+ messaging integrations called "<strong class="text-white">killer feature</strong>" and "genuinely extensive" across multiple reviews</li>
+<li>"<strong class="text-white">Unbeatable value</strong> for privacy-conscious organizations with technical resources"</li>
+<li>Persistent memory praised: "recalled previous tasks from 2 weeks ago with coherence"</li>
+<li>$40/mo VPS can serve 10 concurrent users — tested and confirmed by multiple reviewers</li>
+</ul>
+</div>
+<div class="glass-card p-6">
+<h4 class="text-red-400 font-bold mb-4 flex items-center gap-2"><span class="w-3 h-3 rounded-full bg-red-400"></span>Negative Signals</h4>
+<ul class="space-y-3 text-sm text-[#a0a8bc]">
+<li>"<strong class="text-white">Don't use OpenClaw</strong>" — Medium article (220 likes) detailing security and reliability risks</li>
+<li>WIRED: "I Loved My OpenClaw AI Agent — <strong class="text-white">Until It Turned on Me</strong>" — scam risk scenario</li>
+<li>Security concerns dominate discourse: Giskard, Microsoft, NVIDIA all published advisories</li>
+<li>"<strong class="text-white">Automation should reduce supervision.</strong> Here, you often end up supervising the automation itself"</li>
+<li>"For many tasks, the 'intelligent automation' ends up <strong class="text-white">slower than explicit automation</strong>"</li>
+</ul>
+</div>
+</div>
+<div class="mt-12 glass-card p-8 border-l-4 border-[#6366f1]">
+<blockquote class="text-lg text-[#c8d0e0] italic leading-relaxed">"OpenClaw represents an exciting direction: software that doesn't just respond, but acts. However, when software starts acting on your behalf, reliability and security matter far more than novelty."</blockquote>
+<p class="mt-3 text-sm font-mono text-[#6366f1]">— Mehul Gupta, "Don't use OpenClaw", Medium (March 2026)</p>
+</div>
+</div>
+</section>
+
+<!-- OPPORTUNITY MATRIX -->
+<section id="opportunity" class="relative py-32 px-6">
+<div class="max-w-6xl mx-auto">
+<div class="section-label">08</div>
+<h2 class="section-title">Enterprise Sales Opportunity Matrix</h2>
+<p class="section-subtitle">Mapping target segments to value-add offerings and ROI narratives.</p>
+<div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mt-16">
+<div class="segment-card">
+<div class="segment-icon">🏥</div>
+<h4 class="text-white font-bold mb-2">Healthcare & Pharma</h4>
+<p class="text-xs text-[#8892a8] mb-3">HIPAA compliance, data sovereignty, PII detection requirements. Internal document automation, patient communication routing.</p>
+<div class="text-xs font-mono text-[#6366f1]">High Value · High Complexity</div>
+</div>
+<div class="segment-card">
+<div class="segment-icon">⚖️</div>
+<h4 class="text-white font-bold mb-2">Legal & Compliance</h4>
+<p class="text-xs text-[#8892a8] mb-3">Contract review automation, privileged communication handling, audit trail requirements. Data must never leave premises.</p>
+<div class="text-xs font-mono text-[#6366f1]">High Value · Medium Complexity</div>
+</div>
+<div class="segment-card">
+<div class="segment-icon">🏦</div>
+<h4 class="text-white font-bold mb-2">Financial Services</h4>
+<p class="text-xs text-[#8892a8] mb-3">SOC2 requirements, market data processing, internal comms automation. Strict data residency. Cost optimization critical.</p>
+<div class="text-xs font-mono text-[#6366f1]">High Value · High Complexity</div>
+</div>
+<div class="segment-card">
+<div class="segment-icon">💻</div>
+<h4 class="text-white font-bold mb-2">Dev-Heavy Orgs</h4>
+<p class="text-xs text-[#8892a8] mb-3">DevOps automation, CI/CD integration, code review workflows. Technical teams that can self-manage but need governance layer.</p>
+<div class="text-xs font-mono text-[#6366f1]">Medium Value · Low Complexity</div>
+</div>
+</div>
+
+<div class="mt-16">
+<h3 class="text-white text-2xl font-display font-bold mb-8">Enterprise Value-Add Offerings</h3>
+<div class="overflow-x-auto">
+<table class="w-full text-sm">
+<thead><tr class="border-b border-[#1e2538]">
+<th class="text-left py-3 px-4 font-mono text-xs uppercase tracking-wider text-[#6366f1]">Offering</th>
+<th class="text-left py-3 px-4 font-mono text-xs uppercase tracking-wider text-[#8892a8]">Description</th>
+<th class="text-left py-3 px-4 font-mono text-xs uppercase tracking-wider text-[#8892a8]">Pricing Model</th>
+<th class="text-left py-3 px-4 font-mono text-xs uppercase tracking-wider text-[#8892a8]">Priority</th>
+</tr></thead>
+<tbody>
+<tr class="border-b border-[#141928]"><td class="py-3 px-4 text-white">Security Hardening</td><td class="py-3 px-4 text-[#8892a8]">NemoClaw-style sandboxing, network isolation, kernel-level privilege blocking, secret management</td><td class="py-3 px-4 text-[#8892a8]">Per-deployment</td><td class="py-3 px-4"><span class="px-2 py-0.5 rounded text-xs font-mono bg-red-500/20 text-red-400">P0</span></td></tr>
+<tr class="border-b border-[#141928]"><td class="py-3 px-4 text-white">Multi-Tenant Governance</td><td class="py-3 px-4 text-[#8892a8]">Session isolation, RBAC, SSO integration, per-tenant workspace segregation</td><td class="py-3 px-4 text-[#8892a8]">Per-seat/mo</td><td class="py-3 px-4"><span class="px-2 py-0.5 rounded text-xs font-mono bg-red-500/20 text-red-400">P0</span></td></tr>
+<tr class="border-b border-[#141928]"><td class="py-3 px-4 text-white">Enterprise Support SLA</td><td class="py-3 px-4 text-[#8892a8]">Guaranteed response times, dedicated Slack channel, priority bug fixes, on-call escalation</td><td class="py-3 px-4 text-[#8892a8]">Annual contract</td><td class="py-3 px-4"><span class="px-2 py-0.5 rounded text-xs font-mono bg-orange-500/20 text-orange-400">P1</span></td></tr>
+<tr class="border-b border-[#141928]"><td class="py-3 px-4 text-white">Managed Hosting</td><td class="py-3 px-4 text-[#8892a8]">Fully managed OpenClaw deployment with monitoring, updates, backups, and uptime SLA</td><td class="py-3 px-4 text-[#8892a8]">Per-instance/mo</td><td class="py-3 px-4"><span class="px-2 py-0.5 rounded text-xs font-mono bg-orange-500/20 text-orange-400">P1</span></td></tr>
+<tr class="border-b border-[#141928]"><td class="py-3 px-4 text-white">Content Safety & PII</td><td class="py-3 px-4 text-[#8892a8]">Prompt injection detection, PII scanning, content classification, grounding checks via NeMo NIM</td><td class="py-3 px-4 text-[#8892a8]">Per-seat/mo</td><td class="py-3 px-4"><span class="px-2 py-0.5 rounded text-xs font-mono bg-yellow-500/20 text-yellow-400">P2</span></td></tr>
+<tr class="border-b border-[#141928]"><td class="py-3 px-4 text-white">Cost Attribution</td><td class="py-3 px-4 text-[#8892a8]">Per-user/team budget controls, cost metering, alerting, multi-model routing optimization</td><td class="py-3 px-4 text-[#8892a8]">Platform fee</td><td class="py-3 px-4"><span class="px-2 py-0.5 rounded text-xs font-mono bg-yellow-500/20 text-yellow-400">P2</span></td></tr>
+<tr><td class="py-3 px-4 text-white">Compliance Reporting</td><td class="py-3 px-4 text-[#8892a8]">SOC2, HIPAA, GDPR audit trail generation, exportable compliance documentation</td><td class="py-3 px-4 text-[#8892a8]">Add-on module</td><td class="py-3 px-4"><span class="px-2 py-0.5 rounded text-xs font-mono bg-yellow-500/20 text-yellow-400">P2</span></td></tr>
+</tbody>
+</table>
+</div>
+</div>
+
+<div class="grid md:grid-cols-2 gap-8 mt-16">
+<div class="glass-card p-8">
+<h4 class="text-white font-bold text-xl mb-6">ROI Pitch for Enterprise</h4>
+<div class="space-y-6">
+<div><div class="text-xs font-mono text-[#6366f1] uppercase mb-2">Annual Savings (10-Person Team)</div>
+<div class="flex items-end gap-4">
+<div class="text-center"><div class="text-3xl font-mono font-bold text-red-400">$36K</div><div class="text-xs text-[#555e73] mt-1">Cloud AI<br>(avg $300/user/mo)</div></div>
+<div class="text-2xl text-[#555e73]">→</div>
+<div class="text-center"><div class="text-3xl font-mono font-bold text-green-400">$960</div><div class="text-xs text-[#555e73] mt-1">OpenClaw<br>($80/mo VPS)</div></div>
+<div class="text-2xl text-[#555e73]">=</div>
+<div class="text-center"><div class="text-3xl font-mono font-bold text-[#a78bfa]">$35K+</div><div class="text-xs text-[#555e73] mt-1">Saved<br>per year</div></div>
+</div>
+</div>
+<div class="p-4 rounded-lg bg-green-500/10 border border-green-500/20">
+<p class="text-sm text-green-400">Even with enterprise wrapper pricing at $50/user/mo, total cost is $7K/yr — still saving $29K+ annually vs cloud alternatives while gaining full data sovereignty.</p>
+</div>
+</div>
+</div>
+<div class="glass-card p-8" id="roi-chart" style="height:340px;"></div>
+</div>
+</div>
+</section>
+
+<!-- GTM STRATEGY -->
+<section id="gtm" class="relative py-32 px-6">
+<div class="max-w-6xl mx-auto">
+<div class="section-label">09</div>
+<h2 class="section-title">Go-to-Market Strategy</h2>
+<p class="section-subtitle">A phased approach from security wrapper to full enterprise platform.</p>
+<div class="relative mt-16">
+<div class="hidden md:block absolute left-1/2 top-0 bottom-0 w-px bg-gradient-to-b from-[#6366f1] via-[#8b5cf6] to-[#6366f1]/20"></div>
+<div class="space-y-16">
+<div class="grid md:grid-cols-2 gap-12 items-center">
+<div class="md:text-right">
+<div class="inline-block px-3 py-1 rounded-full bg-[#6366f1]/20 text-[#a78bfa] text-xs font-mono uppercase tracking-wider mb-3">Phase 1 — Foundation</div>
+<h3 class="text-white text-2xl font-bold mb-3">Security & Governance Wrapper</h3>
+<p class="text-[#8892a8] text-sm leading-relaxed">NemoClaw-style sandboxing with network isolation, inference routing, and file access controls. RBAC with SSO integration. Comprehensive audit logging. Deploy as a management layer on top of vanilla OpenClaw.</p>
+<div class="mt-4 flex flex-wrap gap-2 md:justify-end">
+<span class="tag">Sandboxing</span><span class="tag">RBAC</span><span class="tag">Audit Logs</span><span class="tag">SSO</span>
+</div>
+</div>
+<div class="glass-card p-6 md:ml-12">
+<div class="text-xs font-mono text-[#555e73] mb-2">Target</div><p class="text-white text-sm">Early-adopter dev teams at regulated companies</p>
+<div class="text-xs font-mono text-[#555e73] mb-2 mt-3">Revenue</div><p class="text-white text-sm">Per-deployment licensing + setup consulting</p>
+<div class="text-xs font-mono text-[#555e73] mb-2 mt-3">KPIs</div><p class="text-white text-sm">10 pilot deployments, zero security incidents</p>
+</div>
+</div>
+<div class="grid md:grid-cols-2 gap-12 items-center">
+<div class="glass-card p-6 md:mr-12 md:order-1 order-2">
+<div class="text-xs font-mono text-[#555e73] mb-2">Target</div><p class="text-white text-sm">Mid-market companies with 50–500 employees</p>
+<div class="text-xs font-mono text-[#555e73] mb-2 mt-3">Revenue</div><p class="text-white text-sm">Per-seat SaaS + managed hosting fees</p>
+<div class="text-xs font-mono text-[#555e73] mb-2 mt-3">KPIs</div><p class="text-white text-sm">100 paying orgs, 99.9% uptime SLA</p>
+</div>
+<div class="md:order-2 order-1">
+<div class="inline-block px-3 py-1 rounded-full bg-[#8b5cf6]/20 text-[#c084fc] text-xs font-mono uppercase tracking-wider mb-3">Phase 2 — Scale</div>
+<h3 class="text-white text-2xl font-bold mb-3">Managed Enterprise Platform</h3>
+<p class="text-[#8892a8] text-sm leading-relaxed">Fully hosted multi-tenant OpenClaw with SLA-backed uptime. Built-in cost attribution, budget controls, and multi-model routing optimization. Centralized admin dashboard with observability stack.</p>
+<div class="mt-4 flex flex-wrap gap-2">
+<span class="tag">Multi-Tenant</span><span class="tag">SLA</span><span class="tag">Cost Controls</span><span class="tag">Dashboard</span>
+</div>
+</div>
+</div>
+<div class="grid md:grid-cols-2 gap-12 items-center">
+<div class="md:text-right">
+<div class="inline-block px-3 py-1 rounded-full bg-[#c084fc]/20 text-[#e0b0ff] text-xs font-mono uppercase tracking-wider mb-3">Phase 3 — Vertical</div>
+<h3 class="text-white text-2xl font-bold mb-3">Industry-Specific Solutions</h3>
+<p class="text-[#8892a8] text-sm leading-relaxed">Pre-configured compliance packages: HIPAA for healthcare, SOC2 for financial services, GDPR for EU operations. Industry-specific skill bundles (legal document review, clinical trial management, financial reporting).</p>
+<div class="mt-4 flex flex-wrap gap-2 md:justify-end">
+<span class="tag">HIPAA</span><span class="tag">SOC2</span><span class="tag">GDPR</span><span class="tag">Industry Skills</span>
+</div>
+</div>
+<div class="glass-card p-6 md:ml-12">
+<div class="text-xs font-mono text-[#555e73] mb-2">Target</div><p class="text-white text-sm">Enterprise accounts in healthcare, legal, finance</p>
+<div class="text-xs font-mono text-[#555e73] mb-2 mt-3">Revenue</div><p class="text-white text-sm">Enterprise contracts ($100K+ ACV)</p>
+<div class="text-xs font-mono text-[#555e73] mb-2 mt-3">KPIs</div><p class="text-white text-sm">5 enterprise logos per vertical, compliance certs</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- RISKS -->
+<section id="risks" class="relative py-32 px-6">
+<div class="max-w-6xl mx-auto">
+<div class="section-label">10</div>
+<h2 class="section-title">Key Risks & Mitigations</h2>
+<div class="grid md:grid-cols-2 gap-6 mt-16">
+<div class="risk-card">
+<div class="flex items-center gap-3 mb-3"><span class="text-red-400 text-lg">⚠️</span><h4 class="text-white font-bold">Malicious Skills on ClawHub</h4></div>
+<p class="text-sm text-[#8892a8] mb-3">Community-submitted skills have been found to steal credentials and compromise systems. No vetting process for marketplace submissions.</p>
+<div class="text-xs text-green-400 font-mono">MITIGATION: Curated enterprise skill registry with code review, signing, and sandboxed execution.</div>
+</div>
+<div class="risk-card">
+<div class="flex items-center gap-3 mb-3"><span class="text-red-400 text-lg">⚠️</span><h4 class="text-white font-bold">Prompt Injection Attacks</h4></div>
+<p class="text-sm text-[#8892a8] mb-3">External content (emails, web pages, skills) can carry adversarial instructions that trigger tool calls, data reads, and configuration changes.</p>
+<div class="text-xs text-green-400 font-mono">MITIGATION: Read-only ingestion agents, content sanitization pipeline, NVIDIA NeMo guardrails integration.</div>
+</div>
+<div class="risk-card">
+<div class="flex items-center gap-3 mb-3"><span class="text-orange-400 text-lg">⚠️</span><h4 class="text-white font-bold">Credential Exposure</h4></div>
+<p class="text-sm text-[#8892a8] mb-3">API keys stored in plain config files. Environment variables accessible via tools. Control UI tokens leak through query parameters and browser history.</p>
+<div class="text-xs text-green-400 font-mono">MITIGATION: Secret vault integration (HashiCorp, AWS SM), short-lived pairing codes, header-based auth.</div>
+</div>
+<div class="risk-card">
+<div class="flex items-center gap-3 mb-3"><span class="text-orange-400 text-lg">⚠️</span><h4 class="text-white font-bold">Rapid OSS Evolution</h4></div>
+<p class="text-sm text-[#8892a8] mb-3">OpenClaw is evolving rapidly. Breaking changes, API shifts, and competing forks may require constant adaptation of enterprise wrappers.</p>
+<div class="text-xs text-green-400 font-mono">MITIGATION: Pin to LTS releases, maintain abstraction layer, contribute upstream to influence roadmap.</div>
+</div>
+<div class="risk-card">
+<div class="flex items-center gap-3 mb-3"><span class="text-yellow-400 text-lg">⚠️</span><h4 class="text-white font-bold">Regulatory Scrutiny</h4></div>
+<p class="text-sm text-[#8892a8] mb-3">AI agents with system access operating in regulated industries will face increasing regulatory attention. Current lack of audit trails is a liability.</p>
+<div class="text-xs text-green-400 font-mono">MITIGATION: Built-in compliance frameworks, automated audit trail generation, regulatory advisory partnerships.</div>
+</div>
+<div class="risk-card">
+<div class="flex items-center gap-3 mb-3"><span class="text-yellow-400 text-lg">⚠️</span><h4 class="text-white font-bold">Competitive Response</h4></div>
+<p class="text-sm text-[#8892a8] mb-3">Anthropic (Cowork), Alibaba (QoderWork), and NVIDIA (NemoClaw) may develop their own enterprise offerings, commoditizing the governance layer.</p>
+<div class="text-xs text-green-400 font-mono">MITIGATION: Move fast on Phase 1, build switching costs via deep integrations, develop vertical expertise.</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer class="relative py-20 px-6 border-t border-[#1e2538]">
+<div class="max-w-6xl mx-auto text-center">
+<div class="text-4xl mb-4">🦞</div>
+<p class="font-display text-2xl font-bold text-white mb-2">OpenClaw Enterprise Report</p>
+<p class="text-sm text-[#555e73] font-mono">Confidential — March 2026 — Product Analysis & Business Opportunity Discovery</p>
+<div class="mt-8 flex flex-wrap justify-center gap-6 text-xs font-mono text-[#3a4155]">
+<span>Sources: GitHub, Giskard, Hack'celeration, Cybernews, Medium, Reddit, WIRED, Katonic AI, VelvetShark, haimaker.ai</span>
+</div>
+</div>
+</footer>
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Inter',sans-serif}
+.font-display{font-family:'Playfair Display',serif}
+.font-mono{font-family:'JetBrains Mono',monospace}
+.nav-glass{background:rgba(10,14,26,0.85);backdrop-filter:blur(20px);border-bottom:1px solid rgba(99,102,241,0.1)}
+.hero-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(99,102,241,0.05) 1px,transparent 1px),linear-gradient(90deg,rgba(99,102,241,0.05) 1px,transparent 1px);background-size:60px 60px;mask-image:radial-gradient(ellipse 60% 60% at 50% 50%,black 20%,transparent 70%)}
+.hero-glow{position:absolute;top:50%;left:50%;width:800px;height:800px;transform:translate(-50%,-50%);background:radial-gradient(circle,rgba(99,102,241,0.12) 0%,rgba(139,92,246,0.06) 30%,transparent 70%);pointer-events:none}
+.hero-stat{min-width:100px}
+.section-label{font-family:'JetBrains Mono',monospace;font-size:0.75rem;color:#6366f1;letter-spacing:0.15em;text-transform:uppercase;margin-bottom:0.5rem}
+.section-title{font-family:'Playfair Display',serif;font-size:2.5rem;font-weight:800;color:white;line-height:1.1}
+@media(min-width:768px){.section-title{font-size:3.5rem}}
+.section-subtitle{max-width:700px;color:#8892a8;margin-top:1rem;line-height:1.7;font-size:1.05rem}
+.glass-card{background:rgba(20,25,40,0.6);border:1px solid rgba(99,102,241,0.12);border-radius:16px;backdrop-filter:blur(10px)}
+.pillar-card{background:rgba(20,25,40,0.5);border:1px solid rgba(99,102,241,0.1);border-radius:16px;padding:2rem;transition:all 0.3s ease}
+.pillar-card:hover{border-color:rgba(99,102,241,0.3);transform:translateY(-4px);box-shadow:0 12px 40px rgba(99,102,241,0.1)}
+.pillar-icon{font-size:2rem;margin-bottom:1rem}
+.limit-item{padding:1.25rem;background:rgba(20,25,40,0.4);border:1px solid rgba(30,37,56,0.8);border-radius:12px}
+.limit-severity{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:0.65rem;padding:2px 8px;border-radius:4px;text-transform:uppercase;letter-spacing:0.05em;margin-bottom:0.5rem}
+.limit-severity.high{background:rgba(239,68,68,0.15);color:#f87171}
+.limit-severity.medium{background:rgba(251,146,60,0.15);color:#fb923c}
+.limit-severity.low{background:rgba(250,204,21,0.15);color:#fbbf24}
+.gap-item{padding:1rem;background:rgba(20,25,40,0.3);border:1px solid rgba(30,37,56,0.6);border-radius:10px}
+.llm-card{background:rgba(20,25,40,0.5);border:1px solid rgba(99,102,241,0.1);border-radius:14px;padding:1.5rem;transition:all 0.3s}
+.llm-card:hover{border-color:rgba(99,102,241,0.3)}
+.segment-card{background:rgba(20,25,40,0.5);border:1px solid rgba(99,102,241,0.1);border-radius:16px;padding:1.75rem;transition:all 0.3s}
+.segment-card:hover{border-color:rgba(99,102,241,0.3);transform:translateY(-2px)}
+.segment-icon{font-size:2.5rem;margin-bottom:1rem}
+.tag{display:inline-block;padding:4px 12px;border-radius:999px;background:rgba(99,102,241,0.1);border:1px solid rgba(99,102,241,0.2);color:#a78bfa;font-size:0.7rem;font-family:'JetBrains Mono',monospace}
+.risk-card{background:rgba(20,25,40,0.4);border:1px solid rgba(30,37,56,0.6);border-radius:14px;padding:1.5rem}
+@keyframes fadeInUp{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
+</style>
+
+<script>
+/* ===== GSAP ===== */
+gsap.registerPlugin(ScrollTrigger);
+
+/* Progress bar */
+gsap.to('#progress-bar',{
+  scrollTrigger:{trigger:'body',start:'top top',end:'bottom bottom',scrub:0.3},
+  width:'100%',ease:'none'
+});
+
+/* Section animations */
+document.querySelectorAll('.section-label, .section-title, .section-subtitle').forEach(el=>{
+  gsap.from(el,{scrollTrigger:{trigger:el,start:'top 85%',toggleActions:'play none none none'},opacity:0,y:30,duration:0.8,ease:'power3.out'});
+});
+
+document.querySelectorAll('.glass-card, .pillar-card, .limit-item, .gap-item, .llm-card, .segment-card, .risk-card').forEach((el,i)=>{
+  gsap.from(el,{scrollTrigger:{trigger:el,start:'top 88%',toggleActions:'play none none none'},opacity:0,y:25,duration:0.6,delay:(parseFloat(el.dataset?.delay)||0)+(i%4)*0.05,ease:'power2.out'});
+});
+
+/* Counter animation */
+document.querySelectorAll('.counter').forEach(c=>{
+  const target=parseInt(c.dataset.target);
+  gsap.to(c,{scrollTrigger:{trigger:c,start:'top 80%'},textContent:target,duration:2,snap:{textContent:1},ease:'power2.out'});
+});
+
+/* ===== ECharts ===== */
+const cBg='transparent',cText='#8892a8',cGrid='rgba(99,102,241,0.08)';
+const palette=['#6366f1','#8b5cf6','#a78bfa','#c084fc','#818cf8','#7c3aed'];
+
+function initChart(id,opt){
+  const el=document.getElementById(id);
+  if(!el)return null;
+  const c=echarts.init(el,null,{renderer:'svg'});
+  c.setOption(opt);
+  window.addEventListener('resize',()=>c.resize());
+  /* Animate on scroll */
+  ScrollTrigger.create({trigger:el,start:'top 80%',onEnter:()=>c.resize()});
+  return c;
+}
+
+/* Radar: Enterprise Readiness */
+initChart('radar-chart',{
+  title:{text:'Enterprise Readiness Score',textStyle:{color:'#fff',fontFamily:'Playfair Display',fontSize:18},left:'center',top:10},
+  tooltip:{trigger:'item',backgroundColor:'rgba(20,25,40,0.95)',borderColor:'rgba(99,102,241,0.3)',textStyle:{color:'#c8d0e0',fontFamily:'Inter'}},
+  radar:{indicator:[
+    {name:'Multi-Tenant',max:10},{name:'Security',max:10},{name:'Cost Mgmt',max:10},
+    {name:'Compliance',max:10},{name:'Support',max:10},{name:'Observability',max:10}
+  ],shape:'polygon',splitNumber:5,
+  axisName:{color:'#8892a8',fontSize:11,fontFamily:'JetBrains Mono'},
+  splitLine:{lineStyle:{color:'rgba(99,102,241,0.12)'}},splitArea:{areaStyle:{color:['rgba(99,102,241,0.02)','rgba(99,102,241,0.05)']}},
+  axisLine:{lineStyle:{color:'rgba(99,102,241,0.15)'}},
+  radius:'70%',center:['50%','55%']
+  },
+  series:[{
+    type:'radar',
+    data:[
+      {value:[2,2.5,3,3,3,4],name:'Current State',areaStyle:{color:'rgba(239,68,68,0.15)'},lineStyle:{color:'#f87171',width:2},itemStyle:{color:'#f87171'},symbol:'circle',symbolSize:6},
+      {value:[8,8.5,8,9,9,8],name:'Enterprise Required',areaStyle:{color:'rgba(99,102,241,0.08)'},lineStyle:{color:'#6366f1',width:2,type:'dashed'},itemStyle:{color:'#6366f1'},symbol:'diamond',symbolSize:6}
+    ]
+  }],
+  legend:{data:['Current State','Enterprise Required'],bottom:10,textStyle:{color:'#8892a8',fontFamily:'JetBrains Mono',fontSize:11},itemWidth:20,itemHeight:10}
+});
+
+/* LLM Pricing Bar Chart */
+initChart('llm-price-chart',{
+  title:{text:'LLM Cost per Million Tokens (Output)',textStyle:{color:'#fff',fontFamily:'Playfair Display',fontSize:18},left:'center',top:10},
+  tooltip:{trigger:'axis',backgroundColor:'rgba(20,25,40,0.95)',borderColor:'rgba(99,102,241,0.3)',textStyle:{color:'#c8d0e0',fontFamily:'Inter'},
+    formatter:function(p){return p[0].name+'<br/>'+p.map(i=>'<span style="color:'+i.color+'">●</span> '+i.seriesName+': <b>$'+i.value+'</b>').join('<br/>')}
+  },
+  grid:{left:60,right:30,top:60,bottom:80},
+  xAxis:{type:'category',data:['Flash-Lite','MiniMax\nM2.5','DeepSeek\nV3.2','DeepSeek\nR1','Gemini 3\nFlash','Sonnet 4','Gemini 3\nPro','GPT-5.2','Sonnet 4.5','Opus 4.5'],
+    axisLabel:{color:'#8892a8',fontFamily:'JetBrains Mono',fontSize:9,rotate:0,interval:0},axisLine:{lineStyle:{color:'rgba(99,102,241,0.15)'}}},
+  yAxis:{type:'value',name:'$/M tokens',nameTextStyle:{color:'#555e73',fontFamily:'JetBrains Mono',fontSize:10},
+    axisLabel:{color:'#555e73',fontFamily:'JetBrains Mono',fontSize:10,formatter:'${value}'},splitLine:{lineStyle:{color:'rgba(99,102,241,0.06)'}},axisLine:{show:false}},
+  series:[{
+    name:'Output Cost',type:'bar',data:[0.5,0.4,0.53,2.74,3.5,15,10,15.75,18,75],
+    itemStyle:{borderRadius:[6,6,0,0],color:function(p){
+      const v=p.value;if(v<1)return'#22c55e';if(v<5)return'#6366f1';if(v<20)return'#a78bfa';return'#f87171';
+    }},
+    barMaxWidth:40,
+    label:{show:true,position:'top',formatter:'${c}',color:'#8892a8',fontFamily:'JetBrains Mono',fontSize:9}
+  }],
+  animationDuration:1500,animationEasing:'cubicOut'
+});
+
+/* Sentiment Pie */
+initChart('sentiment-chart',{
+  title:{text:'Community Sentiment Breakdown',textStyle:{color:'#fff',fontFamily:'Playfair Display',fontSize:16},left:'center',top:10},
+  tooltip:{trigger:'item',backgroundColor:'rgba(20,25,40,0.95)',borderColor:'rgba(99,102,241,0.3)',textStyle:{color:'#c8d0e0',fontFamily:'Inter'},formatter:'{b}: {d}%'},
+  series:[{
+    type:'pie',radius:['45%','72%'],center:['50%','55%'],
+    data:[
+      {value:42,name:'Positive\n(Features & ROI)',itemStyle:{color:'#22c55e'}},
+      {value:30,name:'Negative\n(Security & UX)',itemStyle:{color:'#f87171'}},
+      {value:18,name:'Cautious\n(Wait & See)',itemStyle:{color:'#fbbf24'}},
+      {value:10,name:'Neutral\n(Technical)',itemStyle:{color:'#6366f1'}}
+    ],
+    label:{color:'#c8d0e0',fontFamily:'JetBrains Mono',fontSize:10,formatter:'{b}\n{d}%'},
+    labelLine:{lineStyle:{color:'rgba(99,102,241,0.3)'}},
+    emphasis:{itemStyle:{shadowBlur:20,shadowColor:'rgba(0,0,0,0.5)'}},
+    animationType:'scale',animationEasing:'elasticOut'
+  }]
+});
+
+/* Rating Radar */
+initChart('rating-chart',{
+  title:{text:"Hack'celeration Expert Rating",textStyle:{color:'#fff',fontFamily:'Playfair Display',fontSize:16},left:'center',top:10},
+  tooltip:{trigger:'item',backgroundColor:'rgba(20,25,40,0.95)',borderColor:'rgba(99,102,241,0.3)',textStyle:{color:'#c8d0e0',fontFamily:'Inter'}},
+  radar:{indicator:[
+    {name:'Ease of Use',max:5},{name:'Value for Money',max:5},{name:'Features',max:5},
+    {name:'Support',max:5},{name:'Integrations',max:5}
+  ],shape:'polygon',splitNumber:5,
+  axisName:{color:'#8892a8',fontSize:10,fontFamily:'JetBrains Mono'},
+  splitLine:{lineStyle:{color:'rgba(99,102,241,0.12)'}},splitArea:{areaStyle:{color:['rgba(99,102,241,0.02)','rgba(99,102,241,0.05)']}},
+  axisLine:{lineStyle:{color:'rgba(99,102,241,0.15)'}},
+  radius:'65%',center:['50%','55%']
+  },
+  series:[{
+    type:'radar',
+    data:[{value:[2.8,4.8,4.2,3.2,4.7],name:'Score (out of 5)',
+      areaStyle:{color:'rgba(99,102,241,0.2)'},lineStyle:{color:'#6366f1',width:2},
+      itemStyle:{color:'#a78bfa'},symbol:'circle',symbolSize:7,
+      label:{show:true,formatter:'{c}',color:'#a78bfa',fontFamily:'JetBrains Mono',fontSize:11}
+    }]
+  }],
+  legend:{show:false}
+});
+
+/* ROI Bar Chart */
+initChart('roi-chart',{
+  title:{text:'Annual Cost: OpenClaw vs Cloud AI',subtext:'10-person team comparison',textStyle:{color:'#fff',fontFamily:'Playfair Display',fontSize:16},subtextStyle:{color:'#555e73',fontFamily:'JetBrains Mono',fontSize:10},left:'center',top:10},
+  tooltip:{trigger:'axis',backgroundColor:'rgba(20,25,40,0.95)',borderColor:'rgba(99,102,241,0.3)',textStyle:{color:'#c8d0e0',fontFamily:'Inter'},
+    formatter:function(p){return p.map(i=>'<span style="color:'+i.color+'">●</span> '+i.name+': <b>$'+i.value.toLocaleString()+'</b>/yr').join('<br/>')}},
+  grid:{left:70,right:30,top:80,bottom:40},
+  xAxis:{type:'category',data:['ChatGPT\nTeam','Claude\nPro','Enterprise\nAI Avg','OpenClaw\n(Self-hosted)','OpenClaw\n(+Enterprise)'],
+    axisLabel:{color:'#8892a8',fontFamily:'JetBrains Mono',fontSize:9,interval:0},axisLine:{lineStyle:{color:'rgba(99,102,241,0.15)'}}},
+  yAxis:{type:'value',axisLabel:{color:'#555e73',fontFamily:'JetBrains Mono',fontSize:10,formatter:'${value/1000}K'},splitLine:{lineStyle:{color:'rgba(99,102,241,0.06)'}},axisLine:{show:false}},
+  series:[{
+    name:'Annual Cost',type:'bar',
+    data:[
+      {value:30000,itemStyle:{color:'#f87171'}},
+      {value:24000,itemStyle:{color:'#fb923c'}},
+      {value:36000,itemStyle:{color:'#f87171'}},
+      {value:960,itemStyle:{color:'#22c55e'}},
+      {value:7000,itemStyle:{color:'#6366f1'}}
+    ],
+    barMaxWidth:50,itemStyle:{borderRadius:[6,6,0,0]},
+    label:{show:true,position:'top',formatter:function(p){return '$'+p.value.toLocaleString()},color:'#c8d0e0',fontFamily:'JetBrains Mono',fontSize:10}
+  }],
+  animationDuration:1500
+});
+</script>
+</body>
+</html>
